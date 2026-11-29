@@ -39,41 +39,41 @@
         }
       }
     },
-    "docker-compose@5.7.1": {
-      "last_modified": "2026-11-20T15:12:34Z",
-      "resolved": "github:NixOS/nixpkgs/9996594bd38077de6a018ec17453ba3d99182787#docker-compose",
+    "docker-compose@5.8.0": {
+      "last_modified": "2026-11-28T20:25:06Z",
+      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#docker-compose",
       "source": "devbox-search",
-      "version": "5.7.1",
+      "version": "5.8.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/zc2qp8ngcx7z10k54z5zdv3hqsigrnqa-docker-compose-5.7.1",
+              "path": "/nix/store/jzcf8prznmj98pii92w4xrsylmvndm2m-docker-compose-5.8.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/zc2qp8ngcx7z10k54z5zdv3hqsigrnqa-docker-compose-5.7.1"
+          "store_path": "/nix/store/jzcf8prznmj98pii92w4xrsylmvndm2m-docker-compose-5.8.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/xs4r242lk5kgw0w46zwislr8l52q0ilg-docker-compose-5.7.1",
+              "path": "/nix/store/7fhwf822yxnw002kl9a6hn30193zcsik-docker-compose-5.8.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/xs4r242lk5kgw0w46zwislr8l52q0ilg-docker-compose-5.7.1"
+          "store_path": "/nix/store/7fhwf822yxnw002kl9a6hn30193zcsik-docker-compose-5.8.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/vriz9cnrrba5k3y5hk559kpjxb2kl3si-docker-compose-5.7.1",
+              "path": "/nix/store/indv2p3i6ikrlcabnrscdycj4r968yd8-docker-compose-5.8.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/vriz9cnrrba5k3y5hk559kpjxb2kl3si-docker-compose-5.7.1"
+          "store_path": "/nix/store/indv2p3i6ikrlcabnrscdycj4r968yd8-docker-compose-5.8.0"
         }
       }
     },
