@@ -1,41 +1,41 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "bun@1.4.4": {
-      "last_modified": "2026-12-03T14:10:04Z",
-      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#bun",
+    "bun@1.4.5": {
+      "last_modified": "2026-12-08T14:15:20Z",
+      "resolved": "github:NixOS/nixpkgs/9215894a320ddc5c43b6bae70a5aee66b7fe061a#bun",
       "source": "devbox-search",
-      "version": "1.4.4",
+      "version": "1.4.5",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/92ivw8fpllmvx9wdk923qk841g5d738v-bun-1.4.4",
+              "path": "/nix/store/dbgkzn46f0b4qj01qad65jcl39czzkvj-bun-1.4.5",
               "default": true
             }
           ],
-          "store_path": "/nix/store/92ivw8fpllmvx9wdk923qk841g5d738v-bun-1.4.4"
+          "store_path": "/nix/store/dbgkzn46f0b4qj01qad65jcl39czzkvj-bun-1.4.5"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/h69bg9fqybvpp0wv1kpnp1g8glpqsjzm-bun-1.4.4",
+              "path": "/nix/store/gqqva9q16bpkl5zy3lydf1vcrkkgcn6p-bun-1.4.5",
               "default": true
             }
           ],
-          "store_path": "/nix/store/h69bg9fqybvpp0wv1kpnp1g8glpqsjzm-bun-1.4.4"
+          "store_path": "/nix/store/gqqva9q16bpkl5zy3lydf1vcrkkgcn6p-bun-1.4.5"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/bgip03q613kv21hdvc81xgir5w2ldg7b-bun-1.4.4",
+              "path": "/nix/store/fq8303mg0jgxxz8wz2sn4m4jjavrgm72-bun-1.4.5",
               "default": true
             }
           ],
-          "store_path": "/nix/store/bgip03q613kv21hdvc81xgir5w2ldg7b-bun-1.4.4"
+          "store_path": "/nix/store/fq8303mg0jgxxz8wz2sn4m4jjavrgm72-bun-1.4.5"
         }
       }
     },
